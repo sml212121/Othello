@@ -1,0 +1,22 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      System.out.println("Hello, World!");
+    }
+}
+
+public int scegliModalita(){
+
+    int input = Leggi();
+
+    System.out.println("Scegli la modalità di gioco \n1 Giocatore contro giocatore \n2 Giocatore contro computer");
+
+    if(input == 1){
+
+        // esegui
+    } else if(input == 2){
+
+       // esegui
+    }
+}
